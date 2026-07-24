@@ -1,1 +1,2 @@
-#this is basic code while learning c programming language.
+#this is basic code while learning different programming language,
+separated by structered folders and chapters.

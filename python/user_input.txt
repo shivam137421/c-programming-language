@@ -1,0 +1,1 @@
+python -u "c:\Users\shivam yadav\OneDrive\Desktop\python\questions.py"
